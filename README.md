@@ -6,9 +6,9 @@ A mobile application built with **React Native** and **Expo** that allows users 
 
 ## 📺 Project Demo
 
-Click the image below to watch the application in action:
+Click the video below to watch the application in action:
 
-[](https://www.youtube.com/watch?v=gjG5YHrm2WI)
+[Video](https://www.youtube.com/watch?v=gjG5YHrm2WI)
 
 -----
 
